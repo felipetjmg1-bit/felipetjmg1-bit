@@ -1,13 +1,8 @@
 <div align="center">
-
-# Felipe Marcos de Abreu Aquino
-
-**Fundador e CEO · Impulso Digital Soluções em I.A.**
-
-Engenharia de software, inteligência artificial aplicada, geointeligência e sistemas explicáveis.
-
-[Repositórios](https://github.com/felipetjmg1-bit?tab=repositories) · [ORCID](https://orcid.org/0009-0006-8901-0425) · [Site / portfólio](https://felipetjmj1.github.io/) · [E-mail profissional](mailto:impulsodigitalfinanceira@gmail.com)
-
+  <h1>Felipe Marcos de Abreu Aquino</h1>
+  <p><strong>Fundador e CEO · Impulso Digital Soluções em IA</strong></p>
+  <p>Engenharia de software, inteligência artificial aplicada, geointeligência e sistemas explicáveis.</p>
+  <p><a href="https://github.com/felipetjmg1-bit?tab=repositories">Repositórios</a> · <a href="https://orcid.org/0009-0006-8901-0425">ORCID</a> · <a href="https://felipetjmj1.github.io/">Site / portfólio</a> · <a href="mailto:impulsodigitalfinanceira@gmail.com">E-mail profissional</a></p>
 </div>
 
 Atuação profissional entre Brasília/DF e Minas Gerais. Este perfil reúne implementações de software, protótipos de pesquisa e documentação técnica da Impulso Digital. Os estados de maturidade são descritos de forma explícita; presença no GitHub não significa validação independente, homologação ou prontidão para produção.
