@@ -47,9 +47,9 @@ A visão que orienta o trabalho é contribuir para a **soberania tecnológica br
 
 | Projeto | O que explora | Estado apresentado |
 |---|---|---|
-| [**Aurora GeoIntelligence XAI**](https://github.com/felipetjmg1-bit/aurora-geointelligence-xai) | Geointeligência, inspeção de imagens, agrupamento visual e relatórios; arquitetura CPU-first | MVP experimental |
+| [**Aurora GeoIntelligence XAI**](https://github.com/felipetjmg1-bit/aurora-geointelligence-xai) | Geointeligência, inspeção de imagens, agrupamento visual e relatórios; arquitetura CPU-first | MVP em desenvolvimento |
 | [**Aurora XAI 2.5**](https://github.com/felipetjmg1-bit/aurora-xai-2-5) | Interface e experiências de inteligência artificial explicável | Projeto em evolução |
-| [**Oráculo X-37**](https://github.com/felipetjmg1-bit/oraculo-x37) | APIs Python, modelos scikit-learn e ferramentas MCP | Protótipo experimental |
+| [**Oráculo X-37**](https://github.com/felipetjmg1-bit/oraculo-x37) | APIs Python, modelos scikit-learn e ferramentas MCP | Protótipo em desenvolvimento |
 | [**Sentinela Brasil**](https://github.com/felipetjmg1-bit/sentinela-brasil) | Governança de dados, políticas de acesso, vault local e trilha de auditoria | Protótipo funcional |
 | [**Canário Soberano X**](https://github.com/felipetjmg1-bit/canario-soberano-x) | Arquitetura de IA adaptativa e soberania de dados | Pesquisa e planejamento |
 | [**Aurora Sovereign Intelligence**](https://github.com/felipetjmg1-bit/Aurora-Sovereign-Intelligence) | Componentes Python e arquitetura modular | Demonstração |
