@@ -118,3 +118,7 @@ Consulte o [baseline de engenharia](docs/ENGINEERING_BASELINE.md) para maturidad
 - [Pipeline de CI](.github/workflows/ci.yml)
 
 A maturidade e as capacidades descritas devem corresponder ao código e às evidências disponíveis. Consulte o baseline antes de reproduzir, integrar ou divulgar resultados.
+
+## Portfólio técnico
+
+Consulte o [índice de engenharia dos 35 repositórios](PORTFOLIO-ENGINEERING-STATUS.md) para o catálogo de projetos, maturidade observada e critérios comuns de qualidade.
