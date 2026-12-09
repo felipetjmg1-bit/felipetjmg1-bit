@@ -103,3 +103,7 @@ Este perfil diferencia claramente **pesquisa, conceito, demonstração, protóti
   *Tecnologia com propósito. Engenharia com evidências. Inovação com responsabilidade.*
 
 </div>
+
+## Engenharia e manutenção
+
+Consulte o [baseline de engenharia](docs/ENGINEERING_BASELINE.md) para maturidade observada, arquitetura verificável, plano de validação, segurança e critérios de release.
