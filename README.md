@@ -1,133 +1,105 @@
 <div align="center">
 
-  <!-- Banner animado será inserido quando o GIF binário for publicado. -->
-
   <h1>Felipe Marcos de Abreu Aquino</h1>
-  <h3>Fundador, CEO e Chief AI Architect · Impulso Digital Soluções em IA</h3>
-
-  <p><strong>Construindo tecnologia com propósito, transparência e cooperação.</strong></p>
+  <h3>Arquiteto de IA Multimodal · Fundador & CEO da Impulso Digital Soluções em IA</h3>
+  <p><strong>Pesquisa aplicada, engenharia de IA e tecnologia brasileira com impacto verificável.</strong></p>
 
   <p>
-    <a href="https://github.com/felipetjmg1-bit?tab=repositories"><img src="https://img.shields.io/badge/EXPLORAR-REPOSITÓRIOS-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Explorar repositórios" /></a>
-    <a href="https://github.com/felipetjmg1-bit/aurora-geointelligence-xai"><img src="https://img.shields.io/badge/DESTAQUE-AURORA%20GEOINTELLIGENCE-16a34a?style=for-the-badge" alt="Aurora GeoIntelligence XAI" /></a>
-    <a href="mailto:impulsodigitalfinanceira@gmail.com"><img src="https://img.shields.io/badge/CONTATO-IMPULSO%20DIGITAL-ea580c?style=for-the-badge&logo=gmail&logoColor=white" alt="Contato Impulso Digital" /></a>
+    <a href="https://github.com/felipetjmg1-bit?tab=repositories"><img src="https://img.shields.io/badge/PORTFÓLIO-EXPLORAR%20PROJETOS-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio GitHub" /></a>
+    <a href="https://github.com/felipetjmg1-bit/aurora-geointelligence-xai"><img src="https://img.shields.io/badge/PROJETO%20EM%20DESTAQUE-AURORA%20GEOINTELLIGENCE-16a34a?style=for-the-badge" alt="Aurora GeoIntelligence XAI" /></a>
+    <a href="mailto:impulsodigitalfinanceira@gmail.com"><img src="https://img.shields.io/badge/CONTATO-PARCEIROS%20E%20INVESTIDORES-f59e0b?style=for-the-badge&logo=gmail&logoColor=black" alt="Contato institucional" /></a>
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/IA-MULTIMODAL-7c3aed?style=flat-square" alt="IA multimodal" />
-    <img src="https://img.shields.io/badge/EXPLAINABLE_AI-XAI-0284c7?style=flat-square" alt="Explainable AI" />
-    <img src="https://img.shields.io/badge/OPEN_SOURCE-COLABORAÇÃO-16a34a?style=flat-square" alt="Open source" />
-    <img src="https://img.shields.io/badge/BASE-BRASIL-f59e0b?style=flat-square" alt="Brasil" />
+    <img src="https://img.shields.io/badge/BRASIL-TECNOLOGIA%20E%20INOVAÇÃO-009739?style=flat-square" alt="Brasil" />
+    <img src="https://img.shields.io/badge/MULTIMODAL_AI-ARQUITETURA-2563eb?style=flat-square" alt="IA multimodal" />
+    <img src="https://img.shields.io/badge/EXPLAINABLE_AI-XAI-facc15?style=flat-square" alt="XAI" />
+    <img src="https://img.shields.io/badge/OPEN_SOURCE-ENGENHARIA-16a34a?style=flat-square" alt="Open source" />
   </p>
 </div>
 
 ---
 
-## 👋 Sobre
+## Perfil profissional
 
-Sou fundador da **Impulso Digital Soluções em IA** e atuo na concepção, prototipagem e documentação de soluções de inteligência artificial e engenharia de software.
+Sou arquiteto de inteligência artificial multimodal, pesquisador e fundador da **Impulso Digital Soluções em IA**, empresa brasileira dedicada à concepção e ao desenvolvimento de soluções de inteligência artificial, software e tecnologias aplicadas.
 
-Minha agenda técnica reúne **IA multimodal, Explainable AI (XAI), geointeligência, governança de dados, APIs, automação e segurança por arquitetura**.
+Minha atuação conecta **arquitetura de IA, sistemas multimodais, Explainable AI (XAI), geointeligência, sensoriamento remoto, governança de dados e engenharia de software**. Trabalho para transformar ideias complexas em sistemas documentados, testáveis e progressivamente verificáveis.
 
-A visão que orienta o trabalho é contribuir para a **soberania tecnológica brasileira por meio da cooperação nacional**, da pesquisa aberta, da documentação verificável e do desenvolvimento responsável.
+**Missão:** contribuir para uma indústria brasileira de inteligência artificial reconhecida internacionalmente, com engenharia responsável, autonomia tecnológica e colaboração científica.
 
-## 🧭 Áreas de atuação e pesquisa
+## Frentes tecnológicas
 
-| Área | Foco |
+| Domínio | Direção de engenharia |
 |---|---|
-| 🧠 IA multimodal e XAI | Sistemas inteligentes, avaliação, interpretabilidade e rastreabilidade |
-| 🌎 Geointeligência | Dados geoespaciais, sensoriamento remoto e processamento CPU-first |
-| 🛡️ Governança e segurança | Privacidade, controle de acesso, auditoria e segurança defensiva |
-| ⚙️ Engenharia de software | APIs, aplicações, automação, testes e arquitetura modular |
-| 🇧🇷 Soberania tecnológica | Pesquisa, documentação e cooperação técnica nacional |
+| 🧠 IA multimodal e XAI | Sistemas que integram modalidades, explicabilidade, avaliação e rastreabilidade |
+| 🌎 Geointeligência | Processamento geoespacial, sensoriamento remoto e fluxos CPU-first |
+| 🛡️ IA responsável e governança | Privacidade, proveniência, auditoria e segurança desde a arquitetura |
+| ⚙️ Engenharia de software | APIs, automação, aplicações, testes, CI/CD e componentes modulares |
+| 🇧🇷 Soberania tecnológica | Pesquisa aplicada, documentação aberta e desenvolvimento nacional |
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
-### Sistemas e protótipos com código
+### Aurora GeoIntelligence XAI
+**Geointeligência e análise de dados ambientais.** Projeto voltado ao processamento de dados raster e imagens de sensoriamento remoto, com arquitetura CPU-first, explicabilidade, testes automatizados e documentação de evidências.
 
-| Projeto | O que explora | Estado apresentado |
-|---|---|---|
-| [**Aurora GeoIntelligence XAI**](https://github.com/felipetjmg1-bit/aurora-geointelligence-xai) | Geointeligência, inspeção de imagens, agrupamento visual e relatórios; arquitetura CPU-first | MVP em desenvolvimento |
-| [**Aurora XAI 2.5**](https://github.com/felipetjmg1-bit/aurora-xai-2-5) | Interface e experiências de inteligência artificial explicável | Projeto em evolução |
-| [**Oráculo X-37**](https://github.com/felipetjmg1-bit/oraculo-x37) | APIs Python, modelos scikit-learn e ferramentas MCP | Protótipo em desenvolvimento |
-| [**Sentinela Brasil**](https://github.com/felipetjmg1-bit/sentinela-brasil) | Governança de dados, políticas de acesso, vault local e trilha de auditoria | Protótipo funcional |
-| [**Canário Soberano X**](https://github.com/felipetjmg1-bit/canario-soberano-x) | Arquitetura de IA adaptativa e soberania de dados | Pesquisa e planejamento |
-| [**Aurora Sovereign Intelligence**](https://github.com/felipetjmg1-bit/Aurora-Sovereign-Intelligence) | Componentes Python e arquitetura modular | Demonstração |
+[Repositório](https://github.com/felipetjmg1-bit/aurora-geointelligence-xai) · [Demonstração pública](https://huggingface.co/spaces/Felipe2231/aurora-geointelligence-xai)
 
-### Pesquisa, conceitos e documentação
+### Outros projetos do ecossistema
 
-| Iniciativa | Tema |
-|---|---|
-| [**Projeto Ybyrá**](https://github.com/felipetjmg1-bit/projeto-ybyra) | Pesquisa em estruturas de integridade, codificação e XAI |
-| [**Cristal 5D / Quartz 5D**](https://github.com/felipetjmg1-bit/quartz-5d-sovereignty) | Proposta conceitual de armazenamento e soberania de dados |
-| [**SQO – Supercomputador Quântico Orbital**](https://github.com/felipetjmg1-bit/SQO-Supercomputador-Quantico-Orbital) | Proposta e documentação de pesquisa |
-| [**Sentinela das Águas**](https://github.com/felipetjmg1-bit/sentinela-das-aguas) | Pesquisa e proposta técnica para monitoramento hídrico |
-| [**Terrabras**](https://github.com/felipetjmg1-bit/Terrabras) | Whitepaper e estudo conceitual |
+- [**Aurora XAI 2.5**](https://github.com/felipetjmg1-bit/aurora-xai-2-5) · experiências de IA explicável.
+- [**Oráculo X-37**](https://github.com/felipetjmg1-bit/oraculo-x37) · APIs Python, modelos e ferramentas MCP.
+- [**Sentinela Brasil**](https://github.com/felipetjmg1-bit/sentinela-brasil) · governança de dados e trilhas de auditoria.
+- [**Canário Soberano X**](https://github.com/felipetjmg1-bit/canario-soberano-x) · pesquisa em IA adaptativa e soberania de dados.
+- [**Aurora Sovereign Intelligence**](https://github.com/felipetjmg1-bit/Aurora-Sovereign-Intelligence) · arquitetura modular de inteligência artificial.
+- [**Sentinela das Águas**](https://github.com/felipetjmg1-bit/sentinela-das-aguas) · pesquisa para monitoramento hídrico.
 
-<p align="center">
-  <a href="https://github.com/felipetjmg1-bit?tab=repositories"><img src="https://img.shields.io/badge/VER%20PORTFÓLIO-COMPLETO-0f766e?style=for-the-badge&logo=github" alt="Ver portfólio completo" /></a>
-</p>
+[Explorar todos os repositórios →](https://github.com/felipetjmg1-bit?tab=repositories)
 
-> **Transparência de maturidade:** os estados acima são descrições resumidas dos projetos. Pesquisa, documentação, demonstração, protótipo e MVP não significam certificação, validação independente, implantação em produção ou parceria institucional formalizada.
-
-## 🧰 Tecnologias presentes no portfólio
+## Stack e práticas
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-222222?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Rasterio-2B6A4B?style=for-the-badge" alt="Rasterio" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge" alt="Gradio" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
-*As tecnologias representam ferramentas encontradas em diferentes repositórios. Não significa que todos os projetos utilizem toda a stack.*
+**Princípios:** testes automatizados · reprodutibilidade · documentação técnica · proveniência de dados · segurança por projeto · transparência sobre limitações.
 
-## 💼 Investidores, patrocinadores e parceiros
+*As tecnologias variam entre os repositórios; os badges indicam ferramentas presentes no portfólio, não uma stack única compartilhada por todos os projetos.*
 
-A Impulso Digital está estruturando oportunidades de investimento, patrocínio, cooperação científica, pilotos e apoio técnico. O portfólio é apresentado por maturidade e evidência, sem confundir pesquisa com produto pronto.
+## Para investidores, instituições e parceiros
 
-- [**Investor & Partner Relations**](INVESTOR-RELATIONS.md) · visão institucional, oportunidades e contato.
-- [**Catálogo de projetos**](PROJECT-PORTFOLIO.md) · escopo, estágio e próximos marcos.
-- [**Roadmap e uso de recursos**](FUNDING-ROADMAP.md) · fases, entregáveis e governança.
-- [**Data Room / Due Diligence**](DUE-DILIGENCE.md) · índice de evidências e documentos pendentes.
-- [**Como apoiar**](SUPPORT.md) · patrocínio, infraestrutura, pesquisa e colaboração.
+A Impulso Digital está aberta a conversas sobre **investimento, patrocínio, cooperação científica, pilotos tecnológicos e parcerias de desenvolvimento**.
 
-📩 **Contato institucional:** [impulsodigitalfinanceira@gmail.com](mailto:impulsodigitalfinanceira@gmail.com) · [WhatsApp](https://wa.me/5531996224300)
+- [Visão para investidores e parceiros](INVESTOR-RELATIONS.md)
+- [Catálogo de projetos](PROJECT-PORTFOLIO.md)
+- [Roadmap e uso de recursos](FUNDING-ROADMAP.md)
+- [Data room e diligência](DUE-DILIGENCE.md)
+- [Como apoiar a iniciativa](SUPPORT.md)
 
-> Investimentos e patrocínios dependem de diligência, estrutura jurídica e instrumentos formais. Não há promessa de retorno financeiro, captação pública ou parceria institucional presumida.
+**Contato institucional:** [impulsodigitalfinanceira@gmail.com](mailto:impulsodigitalfinanceira@gmail.com) · [WhatsApp](https://wa.me/5531996224300)
 
-## 🔬 Princípios de engenharia
+## Formação, pesquisa e presença profissional
 
-- **Explicabilidade:** documentar premissas, métodos, limitações e resultados.
-- **Reprodutibilidade:** instruções claras, testes e evidências verificáveis.
-- **Segurança e privacidade:** considerar dados, permissões e dependências desde o desenho.
-- **Modularidade:** componentes com responsabilidades claras e interfaces documentadas.
-- **Maturidade transparente:** diferenciar pesquisa, simulação, demonstração, protótipo e produção.
-- **Cooperação:** acolher revisão técnica, contribuições open source e colaboração institucional formal.
+- [ORCID](https://orcid.org/0009-0006-8901-0425)
+- [Currículo Lattes](http://lattes.cnpq.br/6200762828020515)
+- [Google Developer Profile](https://g.dev/professorfelipeaquino)
+- [Hugging Face](https://huggingface.co/Felipe2231)
 
-## 🤝 Cooperação e contato
+## Compromisso com evidências
 
-A Impulso Digital está aberta ao diálogo técnico com universidades, institutos de pesquisa, empresas, laboratórios, comunidades de desenvolvimento e instituições públicas, respeitando os processos e instrumentos formais de cada organização.
+Este perfil diferencia claramente **pesquisa, conceito, demonstração, protótipo, MVP e produção**. Resultados técnicos são apresentados com escopo, método e limitações. Métricas, certificações, validações independentes e parcerias só devem ser anunciadas quando houver evidência verificável.
 
 <div align="center">
 
-  **Vamos construir tecnologia brasileira com responsabilidade e colaboração.**
+  **Impulso Digital Soluções em IA · Brasil**
 
-  <a href="mailto:impulsodigitalfinanceira@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-impulsodigitalfinanceira%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-  <a href="https://wa.me/5531996224300"><img src="https://img.shields.io/badge/WHATSAPP-CONVERSAR-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://orcid.org/0009-0006-8901-0425"><img src="https://img.shields.io/badge/ORCID-0009--0006--8901--0425-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="https://g.dev/professorfelipeaquino"><img src="https://img.shields.io/badge/GOOGLE%20DEVELOPER-PROFILE-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Developer Profile" /></a>
-  <a href="http://lattes.cnpq.br/6200762828020515"><img src="https://img.shields.io/badge/CNPq-LATTES-1D4ED8?style=for-the-badge" alt="Currículo Lattes" /></a>
+  *Tecnologia com propósito. Engenharia com evidências. Inovação com responsabilidade.*
 
-  <sub>Impulso Digital · Brasil · Open Source · Tecnologia com propósito</sub>
 </div>
-
-
-## Execução técnica do portfólio
-
-[Plano de execução técnica do portfólio](PORTFOLIO-EXECUTION-PLAN.md) · Critérios de aceite, prioridades P0–P3 e limites de validação.
